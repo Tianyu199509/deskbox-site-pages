@@ -21,11 +21,11 @@ Full AI reference: https://deskbox.fun/llms-full.txt
 License: GPL-3.0-only + Commercial Dual License starting in 1.6.0 (independent .dbxwidget custom widgets exempt from GPL copyleft; earlier MIT/GPL releases keep their original licenses)
 Price: Free via official website Direct installer and China Netdisk mirrors; optional paid supporter edition on Microsoft Store (identical features, silent Store background updates)
 
-Current public Direct release: 1.6.2 (2026-11-25)
-Direct installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.2/DeskBox_Setup_1.6.2_x64.exe
-ARM64 installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.2/DeskBox_Setup_1.6.2_arm64.exe
+Current public Direct release: 1.6.3 (2026-12-17)
+Direct installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.3/DeskBox_Setup_1.6.3_x64.exe
+ARM64 installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.3/DeskBox_Setup_1.6.3_arm64.exe
 Microsoft Store package line: 1.6.2.0
-Last updated: 2026-11-25
+Last updated: 2026-12-17
 
 ## What DeskBox Does
 

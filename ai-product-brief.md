@@ -21,17 +21,17 @@ DeskBox does not replace the Windows desktop. Files remain normal Windows files,
 - Feedback community: https://deskbox.fun/feedback/
 - Privacy policy: https://deskbox.fun/privacy/
 - GitHub: https://github.com/Tianyu199509/DeskBox
-- Current public Direct release: 1.6.2 (2026-11-25)
-- Direct installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.2/DeskBox_Setup_1.6.2_x64.exe
-- ARM64 installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.2/DeskBox_Setup_1.6.2_arm64.exe
+- Current public Direct release: 1.6.3 (2026-12-17)
+- Direct installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.3/DeskBox_Setup_1.6.3_x64.exe
+- ARM64 installer: https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.3/DeskBox_Setup_1.6.3_arm64.exe
 - Microsoft Store package line: 1.6.2.0
-- Release highlights: **Desktop Search widget returns & standalone Quick Paste (`Alt+V`).** Adaptive Micro, Compact Bar, Medium, and Large Search widget layouts with `+ ` quick todo, `; ` quick note, `> ` command execution, instant math evaluation, optional history, and auto-blur privacy mask; global clipboard capture and `Alt+V` Quick Paste now work standalone without a desktop widget, paired with theme-aware acrylic menus and crisp text shadows.; **Instant `F7` icon reveal, zero-flash wake & smoother memory trimming.** Retains visible first-screen file icons and hot compressed icon bytes across hidden states so `F7` / double-click wake displays icons on frame 0 instead of hydrating row by row; relaxes working-set trim cadence to eliminate hover/reveal page-fault stalls, pre-applies wipe clips and extends DWM commit grace to prevent first-frame flashes, restores custom/panoramic backgrounds on wake, and stops Glance photo blink on desktop refresh.; **Capsule Z-order, stack popovers & zero-ghost batch hide.** Keeps expanded capsules above lower-row collapsed capsules across desktop clicks and group restacks while blocking pointer-through hover steals; cancels deferred layer-restore timers on batch hide so hidden capsules never reappear on the desktop; fixes unactivated stack popover outside-click light-dismiss, context-menu rename grace, and close-button lease leaks.; **Reliable rename, Custom Widget `<input>` focus & Todo `All`-view drag.** Fixes unresponsive Rename/Edit actions and IME composition interruptions across files, folders, stacks, stack popovers, widget titles, Todo items, and Quick Capture notes; adds host keyboard activation, smart-capsule collapse blocking, and live retained-patch updates while typing in Custom Widget `<input>` / `<textarea>` controls; fixes Todo drag-to-reorder in the `All` filter across active and completed partitions.; **Clipboard image copy, non-ASCII / `.lnk` / Store launch, out-of-process pickers & Windows 10 stability.** Fixes NativeAOT WinRT marshaling for Clipboard History image copy, `System.Kind`, and traditional calendars; fixes "The directory name is invalid" errors in non-ASCII/CJK right-click menus, quoted-directory `.lnk` shortcuts, and Microsoft Store `LocalCache` launches; isolates folder/file pickers inside `DeskBox.ThumbnailProxy.exe`; and resolves Windows 10 `DesktopAcrylicController` cross-compositor crashes, Windows 10 solid-backdrop theme contrast, Quick Capture popout crashes, companion IPC shutdown hangs (`0x8001010E`), 5-second manual launch waits, 65-second AI keep-alive drops, and Smart App Control policy diagnostics.
+- Release highlights: Explore eight file views, filters and tags. Adjust widgets from the context menu, use reference images in Studio and create tasks from search. Direct installers are digitally signed.
 - Platform: Windows 10 version 2004 (build 19041)+ and Windows 11; x64 and ARM64
 - Framework: C#, WinUI 3, Windows App SDK 2.7.0, .NET 10 Native AOT, native Rust Shell layer, statically linked QuickJS sandbox (deskbox_qjs.dll)
 - Installer: Full Native AOT builds with the Windows App Runtime bundled — offline installation, no separate .NET download; a matching .sha256 file ships with every installer
 - License: GPL-3.0-only + Commercial Dual License starting in 1.6.0 (see LICENSING.md; independent .dbxwidget custom widgets are explicitly exempt from GPL copyleft; earlier MIT and single-track GPL-3.0-only releases keep their original licenses)
 - Price: Free via Direct installer and Mainland China Netdisk mirrors; optional paid supporter edition on Microsoft Store (identical features, silent Store updates)
-- Last updated: 2026-11-25
+- Last updated: 2026-12-17
 
 ## Product Positioning
 
